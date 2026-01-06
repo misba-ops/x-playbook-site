@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mogra X Posting Playbook</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #0d0d0d; color: #e5e5e5; line-height: 1.6; padding: 2rem; max-width: 1000px; margin: 0 auto; }
+    h1 { font-size: 1.75rem; margin-bottom: 0.5rem; color: #fff; }
+    h2 { font-size: 1.1rem; margin: 2.5rem 0 0.75rem; color: #fff; border-bottom: 1px solid #333; padding-bottom: 0.5rem; }
+    h3 { font-size: 1rem; margin: 1.25rem 0 0.5rem; color: #ccc; }
+    .subtitle { color: #888; margin-bottom: 2rem; font-size: 1rem; }
+    .quote { background: #1a1a1a; border-left: 3px solid #4ade80; padding: 1rem 1.25rem; margin: 1rem 0; border-radius: 0 8px 8px 0; }
+    .quote-text { color: #ccc; font-style: italic; margin-bottom: 0.5rem; }
+    .quote-author { color: #666; font-size: 0.85rem; }
+    .card { background: #1a1a1a; border: 1px solid #333; border-radius: 8px; padding: 1rem; margin-bottom: 1rem; }
+    .card-title { font-weight: 600; margin-bottom: 0.75rem; font-size: 0.9rem; color: #fff; }
+    .card ul { list-style: none; }
+    .card li { padding: 0.25rem 0; color: #ccc; font-size: 0.9rem; }
+    .card li::before { content: "→ "; color: #666; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1.5rem; }
+    .grid-3 { grid-template-columns: repeat(3, 1fr); }
+    .grid-5 { grid-template-columns: repeat(5, 1fr); }
+    @media (max-width: 700px) { .grid, .grid-3, .grid-5 { grid-template-columns: 1fr; } }
+    .example { background: #1a1a1a; border: 1px solid #333; border-radius: 8px; padding: 1.25rem; margin-bottom: 1rem; }
+    .example-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem; flex-wrap: wrap; gap: 0.5rem; }
+    .example-author { font-weight: 600; color: #fff; }
+    .example-type { font-size: 0.75rem; background: #2a2a2a; padding: 0.25rem 0.5rem; border-radius: 4px; color: #888; }
+    .example-text { color: #ccc; font-size: 0.95rem; margin-bottom: 0.75rem; line-height: 1.5; }
+    .example-stats { display: flex; gap: 1rem; font-size: 0.8rem; color: #666; flex-wrap: wrap; }
+    .example-why { color: #666; font-size: 0.85rem; margin-top: 0.75rem; padding-top: 0.75rem; border-top: 1px solid #222; }
+    .highlight { border-color: #2d4a2d; }
+    .highlight .example-type { background: #1a3a1a; color: #4ade80; }
+    .stat-green { color: #4ade80; font-weight: 600; }
+    .warning { border-color: #4a2020; }
+    .warning .card-title { color: #e55; }
+    .principle { background: linear-gradient(135deg, #1a1a1a 0%, #252525 100%); border: 1px solid #333; border-radius: 8px; padding: 1rem; text-align: center; }
+    .principle-num { font-size: 1.5rem; font-weight: 700; color: #4ade80; margin-bottom: 0.25rem; }
+    .principle-text { color: #ccc; font-size: 0.85rem; }
+    table { width: 100%; border-collapse: collapse; margin-bottom: 1.5rem; font-size: 0.9rem; }
+    th, td { padding: 0.75rem; text-align: left; border-bottom: 1px solid #222; }
+    th { color: #888; font-weight: 500; font-size: 0.8rem; text-transform: uppercase; }
+    .footer { text-align: center; color: #666; font-style: italic; margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #222; }
+    a { color: #60a5fa; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    pre { background: #111; padding: 0.75rem; border-radius: 4px; font-size: 0.8rem; color: #aaa; white-space: pre-wrap; font-family: monospace; }
+  </style>
+</head>
+<body>
+  <h1>Mogra X Posting Playbook</h1>
+  <p class="subtitle">Internal guide based on 51 posts + team discussions from the last 48 hours</p>
+
+  <h2>🎯 Core Principles (From the Team)</h2>
+  <div class="quote">
+    <div class="quote-text">"we HAVE to open source our conversations and take this exact energy to X"</div>
+    <div class="quote-author">— Nikhil</div>
+  </div>
+  <div class="quote">
+    <div class="quote-text">"go crazy, be perpetually online, keep it raw, funny, off the cuff, and playful"</div>
+    <div class="quote-author">— Nikhil</div>
+  </div>
+  <div class="quote">
+    <div class="quote-text">"Vague posting is in fashion. Let people ask what's up, don't tell too much"</div>
+    <div class="quote-author">— Ravi</div>
+  </div>
+  <div class="quote">
+    <div class="quote-text">"code is solved. only 2 things left: taste + share it insanely and innovatively"</div>
+    <div class="quote-author">— Sowmay</div>
+  </div>
+
+  <h2>📜 The 5 Rules</h2>
+  <div class="grid grid-5">
+    <div class="principle"><div class="principle-num">1</div><div class="principle-text">Two tweets a day</div></div>
+    <div class="principle"><div class="principle-num">2</div><div class="principle-text">Support each other</div></div>
+    <div class="principle"><div class="principle-num">3</div><div class="principle-text">Keep it raw</div></div>
+    <div class="principle"><div class="principle-num">4</div><div class="principle-text">Be vague</div></div>
+    <div class="principle"><div class="principle-num">5</div><div class="principle-text">Don't over-tag</div></div>
+  </div>
+
+  <h2>🏆 Top Performers</h2>
+  
+  <h3>Best: Workflow Demo — 5,954 views</h3>
+  <div class="example highlight">
+    <div class="example-header"><span class="example-author">@sowmay_jain</span><span class="example-type">Workflow</span></div>
+    <div class="example-text">"just asked opus 4.5 on mogra to download a cristiano ronaldo video, find 'pretty little baby' song, add it as background music, and send to my telegram<br><br>it did all of it in single go 🤯<br><br>dude i mass produced a shitpost without opening a single app"</div>
+    <div class="example-stats"><span><strong class="stat-green">5,954</strong> views</span><span>55 likes</span><span>10 reposts</span></div>
+    <div class="example-why"><strong>Why:</strong> Multi-step workflow, funny tone, relatable use case</div>
+  </div>
+
+  <h3>Build Demo — 732 views</h3>
+  <div class="example">
+    <div class="example-header"><span class="example-author">@rohan_2502</span><span class="example-type">Build</span></div>
+    <div class="example-text">"built an e-commerce store with @mograxyz and i'm kinda shocked<br><br>pulled it into Mogra, told it 'make this Apple-style, add auth and store features' - it just did it.<br><br>backend on Fly.io, cart, login, persistent storage. (everything deployed by mogra itself)"</div>
+    <div class="example-stats"><span><strong>732</strong> views</span><span>16 likes</span></div>
+    <div class="example-why"><strong>Why:</strong> Concrete transformation, specific tech, "shocked" reaction</div>
+  </div>
+
+  <h3>Learning in Public — 527 views</h3>
+  <div class="example">
+    <div class="example-header"><span class="example-author">@rohan_2502</span><span class="example-type">Struggle</span></div>
+    <div class="example-text">"So I messed up with Claude Code today.<br><br>Thought I'd be smart and run a bunch of agents in parallel...<br><br>Now they're all stuck. 'Conversation too long' error.<br><br>i am missing something?"</div>
+    <div class="example-stats"><span><strong>527</strong> views</span><span>10 likes</span></div>
+    <div class="example-why"><strong>Why:</strong> Authentic, relatable, invites engagement</div>
+  </div>
+
+  <h3>Vague + Vision</h3>
+  <div class="example">
+    <div class="example-header"><span class="example-author">@itscharann</span><span class="example-type">Tease</span></div>
+    <div class="example-text">"first monday of the year and we're jarvis-fying our labs with @mograxyz on opus 4.5<br><br>this is also a signal of where 2026 is headed - hardware."</div>
+    <div class="example-why"><strong>Why:</strong> Vague but exciting, "jarvis-fying" creates curiosity</div>
+  </div>
+
+  <h2>📝 Post Types</h2>
+  <table>
+    <tr><th>Type</th><th>Hook</th></tr>
+    <tr><td><strong>Workflow</strong></td><td>"asked mogra to X → Y → Z... it just did it"</td></tr>
+    <tr><td><strong>Build</strong></td><td>"built [thing] and i'm shocked"</td></tr>
+    <tr><td><strong>Discovery</strong></td><td>"didn't expect this: opus can..."</td></tr>
+    <tr><td><strong>Struggle</strong></td><td>"so I messed up today..."</td></tr>
+    <tr><td><strong>Philosophical</strong></td><td>"coordination beats concentration"</td></tr>
+    <tr><td><strong>Vague Tease</strong></td><td>"future is looking exciting 😉"</td></tr>
+  </table>
+
+  <h2>⚡ What Works vs What Doesn't</h2>
+  <div class="grid">
+    <div class="card">
+      <div class="card-title">✅ Do This</div>
+      <ul>
+        <li>Specific metrics: "44 mins", "$13", "v14"</li>
+        <li>Multi-step workflows</li>
+        <li>Screenshots of actual work</li>
+        <li>Conversational/funny tone</li>
+        <li>Share struggles, not just wins</li>
+        <li>End with insight or question</li>
+      </ul>
+    </div>
+    <div class="card warning">
+      <div class="card-title">❌ Avoid</div>
+      <ul>
+        <li>Tag too many accounts</li>
+        <li>"We're excited to announce..."</li>
+        <li>Feature lists without context</li>
+        <li>Landing page screenshots</li>
+        <li>Over-explain everything</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>📋 Templates</h2>
+  <div class="grid grid-3">
+    <div class="card"><div class="card-title">Workflow</div><pre>just asked [tool] to [step 1], [step 2], [step 3]
+
+it did all of it 🤯
+
+[reaction]</pre></div>
+    <div class="card"><div class="card-title">Build</div><pre>built [thing] with @mograxyz
+
+[how - 1 line]
+
+[result + screenshot]</pre></div>
+    <div class="card"><div class="card-title">Struggle</div><pre>so I [messed up]
+
+[what happened]
+
+[question]</pre></div>
+  </div>
+
+  <h2>📅 Cadence</h2>
+  <div class="card" style="max-width: 400px;">
+    <ul>
+      <li><strong>Two tweets a day</strong> (set alarms)</li>
+      <li>3-5 valuable replies/day</li>
+      <li>Share links in bhindi internal</li>
+      <li>Like/RT each other's posts</li>
+    </ul>
+  </div>
+
+  <p class="footer">If it feels useful, it performs. If it feels promotional, it won't.<br><br><strong>Open source our closed door conversations.</strong><br><br><a href="https://x.com/mograxyz">@mograxyz</a> · Jan 2026</p>
+</body>
+</html>
